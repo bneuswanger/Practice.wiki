@@ -1,1 +1,1 @@
-Welcome to the Practice wiki!
+Welcome to the FAQ, <foo>!
