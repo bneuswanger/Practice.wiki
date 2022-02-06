@@ -1,1 +1,1 @@
-Welcome to the FAQ, <foo>!
+Welcome to the FAQ!
