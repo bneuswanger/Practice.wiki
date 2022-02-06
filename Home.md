@@ -5,7 +5,7 @@ A:
 Q:
 A:
 ## CSS
-Q:
+### Remember to set border-sizing border-box
 A:
 Q:
 A:
