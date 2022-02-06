@@ -6,7 +6,9 @@ Q:
 A:
 ## CSS
 ### Remember to set border-sizing border-box
-A:
+A: *, *::after, *::before {
+box-sizing: border-box;
+}
 Q:
 A:
 ## JS
