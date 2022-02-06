@@ -1,7 +1,3 @@
-# FAQ
-
-
-
 ## Git/GitHub
 
 
