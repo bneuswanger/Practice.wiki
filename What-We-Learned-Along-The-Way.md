@@ -1,0 +1,3 @@
+Why did our JS work on Android devices and not on Apple, either in Safari or Chrome for IOS?
+
+Turns out you need to use innerContent instead of innerText for the Snowman app to function correctly. The reason being,  innerText (per MDN) "is aware of the rendered appearance of text," while textContent is not.  Meaning, if the text is not actually displayed on the page, what I was asking for in this code is going to be false every time because nothing is actually displayed.  textContent looks beyond the hidden nature, sees the letter hiding in there, and can reference it.
